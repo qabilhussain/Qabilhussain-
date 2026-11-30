@@ -7,10 +7,10 @@ app.use(express.json());
 // 1. آپ کی تفصیلات
 // ======================================================
 const OWNER_NAME = process.env.OWNER_NAME || "قابلِ حسین";
-const BUSY_NOTE = process.env.BUSY_NOTE || "اس وقت مصروف ہیں (ڈیوٹی یا ڈرائیونگ پر ہیں)";
+const BUSY_NOTE = process.env.BUSY_NOTE || "اس وقت مصروف ہیں (ڈیوٹی پر ہیں)";
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "YOUR_GEMINI_API_KEY";
-const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
 const PORT = process.env.PORT || 3000;
 
 // صرف WhatsApp Cloud API کے لیے (Android AutoResponder کے لیے ان کی ضرورت نہیں)
